@@ -1,26 +1,25 @@
-# 09 - Glosario tecnico
+# 09 - Glosario técnico
 
-**Entrega incremental:** version nueva de un proyecto que agrega una mejora funcional o tecnica.
+**Entrega incremental:** nueva versión del proyecto que incorpora mejoras o nuevas funciones sin empezar desde cero.
 
-**JSON Server:** herramienta que simula una API REST local usando un archivo `db.json`.
+**JSON Server:** herramienta que permite simular una API REST utilizando un archivo `db.json` para almacenar datos.
 
-**Vite:** herramienta para ejecutar proyectos web modernos en desarrollo local.
+**Vite:** entorno de desarrollo que facilita ejecutar y probar aplicaciones web de forma rápida.
 
-**Validacion:** comprobacion de que los datos ingresados cumplen reglas antes de procesarse.
+**Validación:** proceso de verificar que los datos ingresados cumplen las reglas establecidas antes de guardarlos.
 
-**Dashboard:** panel visual que resume datos importantes del proyecto.
+**Dashboard:** panel donde se muestran de forma visual los datos, estadísticas y métricas del proyecto.
 
-**Evidencia:** captura, archivo o registro que demuestra que una prueba fue realizada.
+**Evidencia:** captura de pantalla, documento o registro que demuestra que una prueba o actividad fue realizada.
 
-**Argumentacion tecnica:** explicacion del por que de una decision de desarrollo.
+**Argumentación técnica:** explicación de las razones por las que se eligieron determinadas herramientas o soluciones durante el desarrollo.
 
-**Mejora continua:** proceso de proponer optimizaciones futuras para un proyecto.
+**Mejora continua:** proceso de identificar oportunidades para optimizar el proyecto en futuras versiones.
 
-**Responsive:** capacidad de una web de adaptarse a diferentes tamanos de pantalla.
+**Responsive:** característica que permite que una página web se adapte correctamente a diferentes tamaños de pantalla.
 
-**README:** archivo principal de documentacion de un proyecto.
+**README:** documento principal del proyecto donde se explica su funcionamiento, instalación y ejecución.
 
-**API:** interfaz que permite consultar, crear, actualizar o eliminar datos.
+**API:** interfaz que permite intercambiar información entre una aplicación y un servidor para consultar o modificar datos.
 
-**Checklist:** lista de verificacion para confirmar requisitos antes de entregar.
-
+**Checklist:** lista de verificación utilizada para confirmar que todos los requisitos del proyecto fueron cumplidos antes de la entrega.
